@@ -28,7 +28,7 @@ export function Footer() {
             {/* Warna alas logo disamakan persis dengan footer; detail putih pada logo tetap terbaca. */}
             <Link href="/" className="inline-flex rounded-2xl bg-[#151A17] p-2.5" aria-label="PAPYUS — Beranda">
               <Image
-                src="/logo-papyus.png?v=2"
+                src="/logo-papyus.png?v=3"
                 alt="PAPYUS"
                 width={881}
                 height={331}

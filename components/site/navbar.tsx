@@ -48,7 +48,7 @@ export function Navbar() {
               image-component selalu terdaftar di graph client (memori error
               “module factory is not available” pada tab lama). */}
           <Image
-            src="/logo-papyus.png?v=2"
+            src="/logo-papyus.png?v=3"
             alt="PAPYUS"
             width={881}
             height={331}

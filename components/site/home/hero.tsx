@@ -87,7 +87,7 @@ export function Hero() {
         <figure className="relative mx-auto mt-5 w-full max-w-[540px] md:col-start-2 md:row-span-4 md:row-start-2 md:mt-6 md:max-w-none md:self-start">
           <div aria-hidden className="absolute inset-[12%] rounded-[42%] bg-gradient-to-br from-[#A6E38E]/55 via-[#FFD93D]/25 to-[#5CC46A]/40 blur-3xl" />
           <Image
-            src="/images/papyus-distillation-system.png?v=2"
+            src="/images/papyus-distillation-system.png?v=3"
             alt="Foto alat transparan prototipe PAPYUS: reaktor, filter tar vertikal, kondensor spiral, dan kolektor"
             width={1448}
             height={1086}

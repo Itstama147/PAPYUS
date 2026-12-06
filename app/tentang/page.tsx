@@ -68,7 +68,7 @@ export default function TentangPage() {
 
           <figure className="relative aspect-[16/10] overflow-hidden rounded-3xl border border-line shadow-sm lg:col-start-2 lg:aspect-auto">
             <Image
-              src="/images/proyek/cerita-proyek.jpeg?v=2"
+              src="/images/proyek/cerita-proyek.jpeg?v=3"
               alt="Dokumentasi proyek PAPYUS"
               fill
               sizes="(max-width: 1023px) 100vw, 320px"
@@ -98,7 +98,7 @@ export default function TentangPage() {
               >
                 {m.fotoFile ? (
                   <Image
-                    src={`/images/tim/${m.fotoFile}?v=2`}
+                    src={`/images/tim/${m.fotoFile}?v=3`}
                     alt={`Foto ${m.nama}`}
                     width={64}
                     height={64}
@@ -126,7 +126,7 @@ export default function TentangPage() {
 
           <div className="mt-6 flex flex-col items-start gap-4 rounded-3xl border border-line bg-white p-6 sm:flex-row sm:items-center">
             <Image
-              src="/images/tim/guru-pembimbing.jpeg?v=2"
+              src="/images/tim/guru-pembimbing.jpeg?v=3"
               alt="Foto guru pembimbing"
               width={64}
               height={64}
@@ -150,7 +150,7 @@ export default function TentangPage() {
           <div className="rounded-3xl border border-line bg-card p-6 md:p-8">
             <div className="flex items-center gap-4">
               <Image
-                src="/images/sekolah/sekolah.jpeg?v=2"
+                src="/images/sekolah/sekolah.jpeg?v=3"
                 alt="Foto sekolah PAPYUS"
                 width={64}
                 height={64}

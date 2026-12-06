@@ -32,7 +32,7 @@ export function ComponentExplorer() {
           className="relative overflow-hidden rounded-3xl border border-line bg-black"
         >
           <Image
-            src="/images/prototipe-eksplor.webp?v=2"
+            src="/images/prototipe-eksplor.webp?v=3"
             alt="Prototipe PAPYUS: panci tekanan di atas kompor portabel (kiri) terhubung ke tabung filter tar dan kondensor spiral (kanan)"
             width={1200}
             height={900}

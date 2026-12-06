@@ -152,7 +152,7 @@ export function InteractiveCalculators() {
 
           <div className="mt-6 flex flex-col gap-4 rounded-2xl border border-[#C9DED0] bg-gradient-to-r from-[#F4F7EE] to-[#E4EFE8] p-4 sm:flex-row sm:items-center sm:px-5">
             <div className="flex h-[112px] w-[112px] shrink-0 items-center justify-center overflow-hidden rounded-xl border border-[#D4E1D6] bg-white">
-              <Image src="/images/papyus-sample-spray-v2.png?v=2" alt="Foto kemasan botol sampel formulasi semprot 50 mL" width={900} height={900} className="h-full w-full object-cover" />
+              <Image src="/images/papyus-sample-spray-v2.png?v=3" alt="Foto kemasan botol sampel formulasi semprot 50 mL" width={900} height={900} className="h-full w-full object-cover" />
             </div>
             <div className="min-w-0">
               <span className="inline-flex rounded-md bg-g-900 px-3 py-1 text-[9px] font-black tracking-wide text-white uppercase">Sampel formulasi · 50 mL</span>

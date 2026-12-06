@@ -8,11 +8,11 @@ const nextConfig: NextConfig = {
     ? { output: "export" as const, trailingSlash: true, images: { unoptimized: true } }
     : {
         images: {
-          // Cache-busting ?v=2 pada aset lokal harus diizinkan eksplisit,
+          // Cache-busting ?v=3 pada aset lokal harus diizinkan eksplisit,
           // jika tidak next/image menolak URL berquery saat build.
           localPatterns: [
             { pathname: "/**" },
-            { pathname: "/**", search: "?v=2" },
+            { pathname: "/**", search: "?v=3" },
           ],
         },
       }),
