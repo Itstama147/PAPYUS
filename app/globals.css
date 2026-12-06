@@ -1,0 +1,364 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  /* ===== Brand: PAPYUS Sunrise (ACC final — hijau × kuning × krem, tanpa ungu) ===== */
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-cream: var(--cream);
+  --color-line: var(--line);
+  --color-g-100: var(--g-100);
+  --color-g-300: var(--g-300);
+  --color-g-500: var(--g-500);
+  --color-g-700: var(--g-700);
+  --color-g-900: var(--g-900);
+  --color-y-100: var(--y-100);
+  --color-y-300: var(--y-300);
+  --color-y-500: var(--y-500);
+  --color-y-700: var(--y-700);
+  --color-y-900: var(--y-900);
+
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-heading: var(--font-sans);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+  /* ===== PAPYUS Sunrise · LIGHT ===== */
+  --background: #fafaf4;
+  --foreground: #151a17;
+  --card: #ffffff;
+  --card-foreground: #151a17;
+  --popover: #ffffff;
+  --popover-foreground: #151a17;
+  --primary: #14583a; /* tombol utama — putih 8,3:1 ✓ */
+  --primary-foreground: #ffffff;
+  --secondary: #5cc46a; /* hijau segar — teks gelap ✓ */
+  --secondary-foreground: #10240f;
+  --muted: #eff1e9;
+  --muted-foreground: #5a6459;
+  --accent: #ffd93d; /* signature kuning */
+  --accent-foreground: #3a2c02;
+  --destructive: #d4432b;
+  --border: #e4e5de;
+  --input: #e4e5de;
+  --ring: #2f9250;
+  --chart-1: #14583a;
+  --chart-2: #5cc46a;
+  --chart-3: #ffd93d;
+  --chart-4: #a6e38e;
+  --chart-5: #a97a0b;
+  --radius: 1rem; /* kartu 16px sesuai wireframe */
+  --sidebar: #fafaf4;
+  --sidebar-foreground: #151a17;
+  --sidebar-primary: #14583a;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #eff1e9;
+  --sidebar-accent-foreground: #14583a;
+  --sidebar-border: #e4e5de;
+  --sidebar-ring: #2f9250;
+
+  /* --font-sans dimiliki next/font lokal (app/layout.tsx) */
+
+  /* ===== Brand raw tokens ===== */
+  --ink: #151a17;
+  --ink-2: #353b36;
+  --cream: #f8f5cc;
+  --line: #e4e5de;
+  --g-100: #ddf5d0;
+  --g-300: #a6e38e;
+  --g-500: #5cc46a;
+  --g-700: #2f9250;
+  --g-900: #14583a;
+  --y-100: #fff8cc;
+  --y-300: #ffee8a;
+  --y-500: #ffd93d;
+  --y-700: #ebb41c;
+  --y-900: #a97a0b;
+
+  /* ===== Gradient resmi (Palet_Final v2) ===== */
+  --grad-pagi: linear-gradient(135deg, #ddf5d0 0%, #ffee8a 52%, #fff8cc 100%);
+  --grad-taman: linear-gradient(120deg, #14583a 0%, #5cc46a 40%, #ffd93d 78%, #ffee8a 100%);
+  --grad-rembangan: linear-gradient(90deg, #fafaf4, #fff8cc 45%, #a6e38e);
+  --grad-senja: linear-gradient(90deg, #a97a0b, #ffd93d 45%, #5cc46a);
+}
+
+.dark {
+  /* Mode gelap = Could (PRD §7) — token disiapkan, diaktifkan menyusul */
+  --background: #151a17;
+  --foreground: #fafaf4;
+  --card: #1e2622;
+  --card-foreground: #fafaf4;
+  --popover: #1e2622;
+  --popover-foreground: #fafaf4;
+  --primary: #5cc46a;
+  --primary-foreground: #10240f;
+  --secondary: #14583a;
+  --secondary-foreground: #ddf5d0;
+  --muted: #232d27;
+  --muted-foreground: #9aa79c;
+  --accent: #ffd93d;
+  --accent-foreground: #3a2c02;
+  --border: #2c3831;
+  --input: #2c3831;
+  --ring: #5cc46a;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans scroll-smooth;
+  }
+  ::selection {
+    background: var(--y-300);
+    color: var(--ink);
+  }
+  :focus-visible {
+    outline: 2px solid var(--g-700);
+    outline-offset: 2px;
+  }
+}
+
+/* ===== Micro-motion M0 (ReactBits menyusul di M1) ===== */
+@keyframes papyus-float {
+  from {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  to {
+    transform: translate3d(4%, -6%, 0) scale(1.08);
+  }
+}
+.aurora-blob {
+  animation: papyus-float 14s ease-in-out infinite alternate;
+}
+.aurora-blob.delay {
+  animation-delay: -7s;
+  animation-duration: 18s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .aurora-blob {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* ── M2 · diagram alur: animasi uap mengalir (FR-T2) ─────────────────── */
+@keyframes vapor-flow {
+  to {
+    stroke-dashoffset: -28;
+  }
+}
+.vapor-line {
+  animation: vapor-flow 1.4s linear infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .vapor-line {
+    animation: none;
+  }
+}
+
+/* ── M4 · NFR-6: sweep reduced-motion global (semua transisi jadi instan) ── */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  html {
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ── PageHeader · daun pepaya jatuh perlahan (dekoratif, tanpa JS) ── */
+@keyframes papyus-leaf-fall {
+  0% {
+    transform: translate3d(0, -12px, 0) rotate(0deg);
+    opacity: 0;
+  }
+  9% {
+    opacity: 0.8;
+  }
+  38% {
+    transform: translate3d(calc(var(--leaf-drift, 36px) * -0.35), 170px, 0) rotate(calc(var(--leaf-turn, 280deg) * 0.38));
+  }
+  72% {
+    transform: translate3d(calc(var(--leaf-drift, 36px) * 0.52), 330px, 0) rotate(calc(var(--leaf-turn, 280deg) * 0.76));
+    opacity: 0.62;
+  }
+  100% {
+    transform: translate3d(var(--leaf-drift, 36px), 520px, 0) rotate(var(--leaf-turn, 280deg));
+    opacity: 0;
+  }
+}
+.header-falling-leaf {
+  animation-name: papyus-leaf-fall;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+  will-change: transform, opacity;
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .header-falling-leaf {
+    animation: none !important;
+    display: none;
+  }
+}
+
+/* ── Shared page headers · PAPYUS Micro Slats + molten reflection ── */
+.header-visuals__slats {
+  opacity: 0.58;
+  mask-image: linear-gradient(to left, #000 2%, rgb(0 0 0 / 82%) 56%, transparent 100%);
+}
+.header-visuals__slat-field {
+  transform-origin: center;
+  animation: papyus-slats-drift 27s ease-in-out infinite alternate;
+}
+.header-visuals__liquid {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: papyus-molten-drift 19s ease-in-out infinite alternate;
+}
+.header-visuals__reflection {
+  stroke-dasharray: 340;
+  stroke-dashoffset: 340;
+  animation: papyus-reflection 12s ease-in-out infinite;
+}
+.header-visuals__reflection--second {
+  animation-delay: -6s;
+  animation-duration: 16s;
+  opacity: 0.5;
+}
+.header-visuals__sheen::before {
+  position: absolute;
+  inset: -20% -30%;
+  content: "";
+  background: linear-gradient(112deg, transparent 38%, rgb(255 248 204 / 14%) 48%, rgb(255 255 255 / 30%) 50%, rgb(92 196 106 / 13%) 53%, transparent 64%);
+  transform: translateX(-55%);
+  animation: papyus-glass-sheen 18s ease-in-out infinite;
+}
+@keyframes papyus-slats-drift {
+  0% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(-8px, 3px, 0) scale(1.015); }
+  100% { transform: translate3d(5px, -4px, 0) scale(1.025); }
+}
+@keyframes papyus-molten-drift {
+  0% { transform: translate3d(-1.2%, 1%, 0) scale(0.98) rotate(-1deg); }
+  100% { transform: translate3d(1.5%, -1.5%, 0) scale(1.035) rotate(1deg); }
+}
+@keyframes papyus-reflection {
+  0%, 12% { stroke-dashoffset: 340; opacity: 0; }
+  32% { opacity: 0.7; }
+  72% { stroke-dashoffset: 0; opacity: 0.45; }
+  100% { stroke-dashoffset: -340; opacity: 0; }
+}
+@keyframes papyus-glass-sheen {
+  0%, 12% { transform: translateX(-55%); opacity: 0; }
+  30% { opacity: 0.75; }
+  68% { transform: translateX(48%); opacity: 0.5; }
+  100% { transform: translateX(70%); opacity: 0; }
+}
+@media (max-width: 640px) {
+  .header-visuals__slats { width: 82%; opacity: 0.32; }
+  .header-visuals__sheen { width: 76%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .header-visuals__slat-field,
+  .header-visuals__liquid,
+  .header-visuals__reflection,
+  .header-visuals__sheen::before {
+    animation: none !important;
+  }
+  .header-visuals__reflection { stroke-dashoffset: 0; opacity: 0.35; }
+  .header-visuals__sheen::before { opacity: 0.18; transform: none; }
+}
+
+/* Simulator schematic: animated vapor/coolant paths, paused for reduced motion. */
+.process-flow-line { animation: papyus-pipe-flow 1.1s linear infinite; }
+.process-coolant-line { animation: papyus-pipe-flow 1.8s linear infinite reverse; }
+@keyframes papyus-pipe-flow { to { stroke-dashoffset: -42; } }
+@media (prefers-reduced-motion: reduce) {
+  .process-flow-line, .process-coolant-line { animation: none; }
+}
+
+/* Fade between routes and newly selected simulator/calculator panels. */
+.route-transition-shell.route-transition-entering {
+  animation: papyus-route-fade-in 220ms ease-out both;
+}
+.route-transition-shell.route-transition-exiting {
+  animation: papyus-route-fade-out 180ms ease-in both;
+  pointer-events: none;
+}
+@keyframes papyus-route-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes papyus-route-fade-out {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+@keyframes papyus-panel-enter {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.simulator-panel,
+.calc-panel-enter {
+  animation: papyus-panel-enter 220ms ease-out both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .route-transition-shell.route-transition-entering,
+  .route-transition-shell.route-transition-exiting,
+  .simulator-panel,
+  .calc-panel-enter { animation: none; }
+}
