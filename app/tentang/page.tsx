@@ -24,8 +24,8 @@ export const metadata: Metadata = {
 
 // Foto awal dipasang sesuai urutan unggahan; nama file bisa diganti saat pemilihan final.
 const ANGGOTA = [
-  { nama: "Dryantama Sucipto", peran: "Ketua", kelas: "XII-7", fotoFile: "anggota-2.jpeg" },
-  { nama: "Nadeen Aulia Aziza", peran: "Anggota", kelas: "XII-1", fotoFile: "" },
+  { nama: "Dryantama Sucipto", peran: "Ketua", kelas: "XII-7", fotoFile: "anggota-1.jpeg" },
+  { nama: "Nadeen Aulia Aziza", peran: "Anggota", kelas: "XII-1", fotoFile: "anggota-2.jpeg" },
 ];
 
 const CERITA = [
